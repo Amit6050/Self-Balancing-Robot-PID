@@ -18,7 +18,7 @@ py -3.12 -m venv .venv
 ## Reproduce the experiment
 
 1. Start with 8° lean, noise scale 0.3 and gains 18, 2, 2.8. The model receives an 80°/s angular velocity impulse at 3 s. Inspect posture near 3.05 s and export the trace.
-2. Disable PID. The model crosses the 35° stop threshold at 0.225 s, before the impulse.
+2. Disable PID. The model crosses the 35° stop threshold at 0.220 s, before the impulse.
 3. Re-enable PID. With the default seed, the model remains upright for 8 s and returns within ±1° in 0.065 s after the impulse. It travels about 3.60 m. A speed or position loop would be needed to prevent drift.
 4. Reduce derivative gain and compare overshoot, saturation and recovery. Each change repeats the same noise sequence.
 
